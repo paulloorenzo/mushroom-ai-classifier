@@ -41,7 +41,7 @@ st.sidebar.markdown("---")
 st.sidebar.info("This app allows you to manage user data in a SQLite database.")
 
 # Main content
-st.title("Paul Lopez Simple User Management")
+st.title("Paul Lopez User Management")
 
 if choice == "Add User":
     st.subheader("Add New User")
@@ -69,3 +69,4 @@ elif choice == "Delete User":
         delete_user(int(user_id))
 
         st.warning(f"User {user_id} deleted!")
+
